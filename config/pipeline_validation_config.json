@@ -1,0 +1,17 @@
+{
+  "required_columns": [
+    "Date",
+    "Region",
+    "Department",
+    "Event Category",
+    "Event Type"
+  ],
+  "non_empty_columns": [
+    "Date",
+    "Region",
+    "Department",
+    "Event Category",
+    "Event Type"
+  ],
+  "allowed_file_extensions": [".csv"]
+}

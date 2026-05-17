@@ -1,0 +1,2 @@
+Record ID,Date,System,Type,Priority,Status,Summary,Impact,Action Taken,Validation Result,Follow Up Needed,Notes
+OPS-001,YYYY-MM-DD,Reporting Pipeline,Validation,Medium,Template,Initial validation template created,No production impact,Created generic validation and operations support structure,Pending,Yes,Replace with real internal records only in private use
